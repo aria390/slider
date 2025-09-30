@@ -1,1 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap");
 @import "tailwindcss";
+body {
+  font-family: "Lexend", sans-serif;
+}
+.one {
+  background-image: url(./one.jpeg);
+}
+
+.two {
+  background-image: url(./two.jpeg);
+}
+
+.tree {
+  background-image: url(./three.jpeg);
+}
+
+.four {
+  background-image: url(./four.jpeg);
+}
+
+.five {
+  background-image: url(./five.jpeg);
+}
+
+.six {
+  background-image: url(./six.jpeg);
+}
+
+.slide {
+  opacity: 0;
+}
+
+.current {
+  opacity: 1;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.move {
+  transform: translateX(600px);
+}
+.anime {
+  transition: all 0.7s ease-in-out;
+}
